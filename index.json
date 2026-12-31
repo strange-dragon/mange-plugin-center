@@ -6,6 +6,13 @@
    "version": "0.2.0",
    "url": "https://github.com/strange-dragon/mange-plugin-center/raw/main/packs/bookmark.kindle-0.2.0.zip",
    "description": "Kindle 式书签：标注时记录章节、页码与全书百分比，一眼看到读到哪了；支持备注"
+  },
+  {
+   "id": "cinema.tts",
+   "name": "剧场朗读",
+   "version": "0.1.0",
+   "url": "https://github.com/strange-dragon/mange-plugin-center/raw/main/packs/cinema.tts-0.1.0.zip",
+   "description": "剧场模式：逐气泡定位放大 + TTS 朗读台词 + 字幕，播完自动翻页；配视觉 AI 识别气泡，未配置走网格导览无声放映"
   }
  ]
 }

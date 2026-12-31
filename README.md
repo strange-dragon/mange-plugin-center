@@ -7,6 +7,7 @@ mange 的官方插件中心。**每个目录 = 一个插件**，根目录 `index
 | 目录 | 插件 | 能力 | 说明 |
 |---|---|---|---|
 | `bookmark/` | Kindle 书签 | reader_action | 标注时记录章节、页码与全书百分比，列表一眼看到读到哪了；可加备注 |
+| `cinema/` | 剧场朗读 | reader_action | 剧场模式：逐气泡定位放大 + TTS 朗读 + 字幕 + 自动翻页；环境变量 CINEMA_VISION_URL（或 AI_DESCRIBE_URL）配视觉 AI 识别气泡台词，未配置走网格导览无声放映 |
 
 ## 安装方式
 

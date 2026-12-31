@@ -1,0 +1,12 @@
+[plugin]
+id = "cinema.tts"
+name = "剧场朗读"
+kind = "extension"
+version = "0.1.0"
+protocol_version = 1
+capabilities = ["reader_action"]
+entry = "./bridge.py"
+
+[plugin.permissions]
+network = true
+local_paths = []
