@@ -1,0 +1,12 @@
+[plugin]
+id = "bookmark.kindle"
+name = "Kindle 书签"
+kind = "extension"
+version = "0.1.0"
+protocol_version = 1
+capabilities = ["reader_action"]
+entry = "./bridge.py"
+
+[plugin.permissions]
+network = false
+local_paths = []
