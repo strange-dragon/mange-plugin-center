@@ -44,7 +44,7 @@ def _now():
 
 def handle(method, params):
     if method == "plugin.describe":
-        return {"id": "bookmark.kindle", "name": "Kindle 书签", "version": "0.1.0",
+        return {"id": "bookmark.kindle", "name": "Kindle 书签", "version": "0.2.0",
                 "protocol_version": 1, "capabilities": ["reader_action"]}
 
     book_id = params.get("book_id", "")
@@ -83,6 +83,20 @@ def handle(method, params):
             data[book_id] = keep
             _save(data)
         return {"removed": True}
+
+    if method == "bookmark.update":
+        chapter_id = params.get("chapter_id", "")
+        page_index = int(params.get("page_index", -1))
+        note = params.get("note", "")
+        with _lock:
+            data = _load()
+            marks = data.get(book_id, [])
+            for m in marks:
+                if m["chapter_id"] == chapter_id and m["page_index"] == page_index:
+                    m["note"] = note
+                    _save(data)
+                    return {"updated": True, "bookmark": m}
+        return {"updated": False}
 
     if method == "bookmark.list":
         with _lock:

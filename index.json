@@ -3,9 +3,9 @@
   {
    "id": "bookmark.kindle",
    "name": "Kindle 书签",
-   "version": "0.1.0",
-   "url": "https://github.com/strange-dragon/mange-plugin-center/raw/main/packs/bookmark.kindle-0.1.0.zip",
-   "description": "Kindle 式书签：标注时记录章节、页码与全书百分比，列表一眼看到读到哪了"
+   "version": "0.2.0",
+   "url": "https://github.com/strange-dragon/mange-plugin-center/raw/main/packs/bookmark.kindle-0.2.0.zip",
+   "description": "Kindle 式书签：标注时记录章节、页码与全书百分比，一眼看到读到哪了；支持备注"
   }
  ]
 }
